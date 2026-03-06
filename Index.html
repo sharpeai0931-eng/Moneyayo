@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Moneyayo Diamonds</title>
+
+<style>
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.logo{
+font-size:40px;
+margin-top:40px;
+}
+
+.card{
+background:#1e293b;
+margin:20px;
+padding:20px;
+border-radius:10px;
+}
+
+button{
+background:#22c55e;
+border:none;
+padding:10px 20px;
+font-size:18px;
+border-radius:8px;
+color:white;
+}
+
+button:hover{
+background:#16a34a;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="logo">
+💎 MONEYAYO DIAMONDS
+</div>
+
+<div class="card">
+<h2>500 Diamonds</h2>
+<p>₹70</p>
+<button onclick="pay70()">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>1000 Diamonds</h2>
+<p>₹130</p>
+<button onclick="pay130()">Buy Now</button>
+</div>
+
+<script>
+
+function pay70(){
+window.location.href="upi://pay?pa=yourupi@upi&pn=Moneyayo&am=70";
+}
+
+function pay130(){
+window.location.href="upi://pay?pa=yourupi@upi&pn=Moneyayo&am=130";
+}
+
+</script>
+
+</body>
+</html>i
